@@ -1,4 +1,29 @@
-# GitHub Repository Bootstrap
+# RenovationExecutionForge
+
+**Status: candidate — product readiness is deferred.**
+
+RenovationExecutionForge is a proposed renovation planning and execution workspace that could translate property goals and budgets into scopes of work, sequencing, cost/material choices, trade coordination, progress tracking, and handover records.
+
+This repository is a prepared engineering foundation only. It does not generate verified construction scopes, provide reliable cost estimates, book contractors, supervise works, certify safety, or guarantee project outcomes. No validated pricing data, supplier/contractor network, local code corpus, or production workflow is connected.
+
+## Product readiness boundary
+
+Product implementation remains deferred until the project has:
+- A named accountable owner and direct evidence for distinct property-owner, contractor, designer, or project-manager workflows.
+- A precise scope boundary against property valuation, contractor marketplaces, project management, and existing portfolio capabilities.
+- Permissioned local cost/material/labor data with provenance, freshness, geography, units, taxes, and uncertainty.
+- Transparent estimate assumptions, confidence intervals, contingency, exclusions, and human approval; no false precision or guaranteed budgets.
+- Contract, change-order, payment milestone, evidence, and dispute workflows with clear legal responsibilities.
+- Safety and building-code boundaries, qualified professional review, permits/inspection handling, and no autonomous safety certification.
+- Privacy, access controls, tenant isolation, retention/deletion, audit, and secure handling of property/site documents.
+- Representative source-grounded fixtures, independent estimate comparisons, schedule/resource edge cases, reproducibility, and security tests.
+- Evidence of non-overlap with workflow/optimization capabilities and an approved distribution/support/naming strategy.
+
+**Naming status:** RenovationExecutionForge is provisional and not legally or commercially cleared.
+
+Do not use this repository as a source of guaranteed construction costs, contractor endorsements, code compliance, or safety certification. No estimate accuracy or project delivery performance is claimed.
+
+---
 
 [GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
 
