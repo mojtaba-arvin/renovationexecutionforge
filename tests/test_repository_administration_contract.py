@@ -30,8 +30,19 @@ class RepositoryAdministrationContractTests(unittest.TestCase):
         self.assertIs(admin["desired"]["delete_branch_on_merge"], True)
         self.assertEqual(admin["desired"]["merge_methods"], "PRESERVE_EXISTING")
         self.assertEqual(admin["desired"]["rulesets"], "PRESERVE_EXISTING")
-        self.assertEqual(admin["observed"]["status"], "NOT_OBSERVED")
-        self.assertEqual(admin["reconciliation"]["status"], "NOT_REQUESTED")
+        self.assertEqual(admin["observed"]["status"], "OBSERVED")
+        self.assertEqual(admin["observed"]["settings"], {
+            "allow_auto_merge": True,
+            "delete_branch_on_merge": True,
+            "allow_merge_commit": True,
+            "allow_rebase_merge": True,
+            "allow_squash_merge": True,
+        })
+        self.assertEqual(admin["observed"]["rulesets"], "PRESERVED")
+        self.assertEqual(admin["observed"]["evidence"]["branch_protection_state"], "NOT_CONFIGURED")
+        self.assertEqual(admin["reconciliation"]["status"], "APPLIED_VERIFIED")
+        self.assertEqual(admin["reconciliation"]["gateway_operation"], "GH-024")
+        self.assertEqual(admin["reconciliation"]["readback"], "MATCH")
 
     def test_manifest_validation_accepts_admin_contract(self):
         manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
