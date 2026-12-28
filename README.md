@@ -26,8 +26,16 @@ Do not use this repository as a source of guaranteed construction costs, contrac
 ## RenovationExecutionForge documentation
 
 - [Product positioning and cost/construction boundaries](docs/product-positioning.md)
+- [Product brief](docs/product-brief.md)
+- [Capability scope and non-goals](docs/capability-scope.md)
+- [Competitor and substitute landscape](docs/competitor-landscape.md)
+- [Naming and brand positioning](docs/naming-and-positioning.md)
+- [Product discovery questions](docs/product-discovery.md)
+- [Conceptual renovation lifecycle](docs/renovation-lifecycle-concept.md)
 - [Product readiness gates](docs/PRODUCT-READINESS.md)
 - [Project Execution Specification (draft)](docs/EXECUTION-SPECIFICATION.md)
+
+These are product-definition and public-market discovery documents only. They do not authorize cost estimation, contractor booking, work supervision, code/safety certification, permit approval, payment processing, or deployment.
 
 ---
 
